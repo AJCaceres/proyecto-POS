@@ -1,0 +1,6 @@
+{
+  "categories": [{ "slug": "destacados", "name": "Destacados" }],
+  "products": [
+    { "sku": "SKU-001", "slug": "producto-1", "name": "Producto 1", "category": "destacados", "description": "Desc 1", "prices": [{ "currency": "GTQ", "amount": 199.0, "tax_rate": 0.12 }] }
+  ]
+}

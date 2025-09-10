@@ -1,0 +1,11 @@
+{
+  "colors": {
+    "primary": "#0ea5e9",
+    "secondary": "#f97316",
+    "text": "#343434",
+    "bg": "#ffffff"
+  },
+  "fonts": { "body": "Inter", "heading": "Poppins" },
+  "radius": { "md": "12px", "xl": "24px" },
+  "spacing": { "sm": 8, "md": 16, "lg": 24 }
+}

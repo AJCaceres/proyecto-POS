@@ -1,0 +1,5 @@
+{
+  "steps": ["cart", "shipping", "payment", "confirm"],
+  "shipping": { "methods": [{ "key": "pickup", "name": "Recoger" }] },
+  "payment": { "provider": "dummy", "currency": "GTQ" }
+}

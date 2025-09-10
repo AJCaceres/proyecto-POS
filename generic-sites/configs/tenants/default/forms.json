@@ -1,0 +1,9 @@
+{
+  "lead_contact": {
+    "fields": [
+      { "key": "name", "label": "Nombre", "type": "text", "required": true },
+      { "key": "email", "label": "Email", "type": "email", "required": true }
+    ],
+    "submit": { "text": "Enviar" }
+  }
+}

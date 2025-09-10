@@ -1,0 +1,8 @@
+# registry of endpoints to migrate
+health
+settings
+content
+catalog
+checkout
+forms
+auth

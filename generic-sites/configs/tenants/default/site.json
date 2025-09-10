@@ -1,0 +1,8 @@
+{
+  "name": "Generic Store",
+  "domain": "localhost",
+  "defaultLocale": "es",
+  "locales": ["es", "en"],
+  "home": "home",
+  "routes": { "home": "home", "catalog": "catalogo", "checkout": "checkout" }
+}

@@ -1,0 +1,15 @@
+{
+  "pages": [
+    {
+      "slug": "home",
+      "title": "Inicio",
+      "seo": { "title": "Inicio", "description": "Landing genérica" },
+      "sections": [
+        { "type": "hero", "props": { "headline": "Vende en minutos", "sub": "Landings + e-commerce por JSON", "ctaText": "Comenzar", "ctaLink": "/checkout" } },
+        { "type": "features-grid", "props": { "items": [{ "title": "Rápido" }, { "title": "Configurable" }, { "title": "Escalable" }] } },
+        { "type": "product-grid", "props": { "category": "destacados", "limit": 8 } },
+        { "type": "form", "props": { "formKey": "lead_contact" } }
+      ]
+    }
+  ]
+}
